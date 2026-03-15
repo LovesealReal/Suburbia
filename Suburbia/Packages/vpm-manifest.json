@@ -1,0 +1,56 @@
+{
+  "dependencies": {
+    "com.vrchat.worlds": {
+      "version": "3.10.2"
+    },
+    "com.hfcred.animationrepathing": {
+      "version": "1.0.4"
+    },
+    "dev.onevr.vrworldtoolkit": {
+      "version": "3.4.0"
+    },
+    "io.github.rurre.vrc-sdk-patches": {
+      "version": "1.0.4"
+    },
+    "com.poiyomi.toon": {
+      "version": "9.3.64"
+    },
+    "com.vrchat.core.vpm-resolver": {
+      "version": "0.1.29"
+    }
+  },
+  "locked": {
+    "com.vrchat.worlds": {
+      "version": "3.10.2",
+      "dependencies": {
+        "com.vrchat.base": "3.10.2"
+      }
+    },
+    "com.vrchat.base": {
+      "version": "3.10.2",
+      "dependencies": {}
+    },
+    "com.hfcred.animationrepathing": {
+      "version": "1.0.4",
+      "dependencies": {}
+    },
+    "dev.onevr.vrworldtoolkit": {
+      "version": "3.4.0",
+      "dependencies": {}
+    },
+    "io.github.rurre.vrc-sdk-patches": {
+      "version": "1.0.4",
+      "dependencies": {
+        "com.vrchat.base": ">=3.9.x"
+      }
+    },
+    "com.poiyomi.toon": {
+      "version": "9.3.64",
+      "dependencies": {}
+    },
+    "com.vrchat.core.vpm-resolver": {
+      "version": "0.1.29",
+      "dependencies": {}
+    }
+  }
+}
